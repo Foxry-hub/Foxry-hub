@@ -1,16 +1,16 @@
 <!-- Banner Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=200&section=header&text=Rafa%20Valian&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Creative%20Technologist&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=200&section=header&text=Rafa%20Valian&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Aspiring%20Data%20Analyst%20%7C%20Web%20Developer&descAlignY=60&descSize=16" width="100%" />
 </div>
 
 <!-- Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+scalable+web+systems+%26+AI+integrations;Bridging+Software+Engineering+with+Visual+Art;Information+Systems+Student+%40+UBSI+Jakarta" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Aspiring+Data+Analyst+%26+Information+Systems+Enthusiast;Turning+Data+into+Actionable+Insights;Building+Web+Applications+%26+Creative+Tech" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Social & Portfolio Badges -->
+<!-- Social & Contact Badges -->
 <p align="center">
   <a href="mailto:rvalian11@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -22,27 +22,28 @@
 
 ---
 
-### 👨‍💻 Tentang Saya
+### 👨‍💻 About Me
 
-Halo! Saya **Rafa Valian Putra Annaffi**, mahasiswa Sistem Informasi di **Universitas Bina Sarana Informatika (UBSI)** sekaligus lulusan Rekayasa Perangkat Lunak dari **SMKN 40 Jakarta**. Saya memiliki ketertarikan mendalam pada titik temu antara **rekayasa perangkat lunak** dan **desain visual**.
+Hi! I'm **Rafa Valian Putra Annaffi**, an undergraduate **Information Systems** student at **Universitas Bina Sarana Informatika (UBSI)** and a Software Engineering graduate from **SMKN 40 Jakarta**. I am currently deepening my expertise in information systems architecture while working toward my career goal of becoming a **Data Analyst**.
 
-- 🔭 **Saat ini sedang mengembangkan:** Sistem *web photobooth* interaktif (**Happy Click**) berbasis Next.js & Prisma, serta eksplorasi integrasi AI pada aplikasi web.
-- 💼 **Pengalaman Industri:** Eks-Intern di **PUSTIKOM Universitas Negeri Jakarta (UNJ)** (mengembangkan sistem e-SSPD, sinkronisasi REST API, & autentikasi Microsoft SSO).
-- 🏆 **Pencapaian & Kompetisi:** AI & QA Engineer di tim hackathon **Logicodix** (*TitikAman*) dan finalis kompetisi UI/UX **JakBee** (*Benerin*).
-- 🎨 **Di luar *coding*:** Menggambar ilustrasi karakter anime/manga secara tradisional, merancang UI/UX di Figma, dan mengelola server *multiplayer* Minecraft.
+- 🎯 **Career Goal:** Aspiring **Data Analyst** passionate about data processing, analytical problem-solving, and bridging business needs with technology.
+- 📚 **Current Focus:** Deepening my understanding of **Information Systems**, database management, and Python data workflows (Pandas) alongside full-stack web development.
+- 💼 **Experience:** Former Intern at **PUSTIKOM Universitas Negeri Jakarta (UNJ)**, where I developed internal assignment systems (e-SSPD), REST API employee synchronization, and Microsoft SSO integration.
+- 🏆 **Hackathons & Projects:** Served as AI & QA Engineer for team **Logicodix** (*TitikAman*) and built **Happy Click**, an interactive web-based photobooth system.
+- 🎨 **Hobbies & Interests:** Outside of tech and data, I enjoy visual arts—especially drawing and sketching.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages & Frameworks**
+**Data, Languages & Frameworks**
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,nodejs,python,html,css,tailwind,bootstrap&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,php,laravel,js,ts,nextjs,nodejs,tailwind,bootstrap&theme=dark" />
 </p>
 
 **Database, DevOps & Environment**
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,prisma,git,github,cloudflare,postman,vscode,windows&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=prisma,git,github,cloudflare,postman,vscode,windows&theme=dark" />
 </p>
 
 **Design & Creative**
@@ -54,13 +55,13 @@ Halo! Saya **Rafa Valian Putra Annaffi**, mahasiswa Sistem Informasi di **Univer
 
 ### 🚀 Featured Projects
 
-| Proyek | Deskripsi | Tech Stack |
+| Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 📸 **Happy Click** | Aplikasi *web photobooth* bergaya Neo-Brutalism dengan mode Kiosk & Operator, *live camera*, cetak langsung, dan berbagi foto via QR Code. | `Next.js 16` `Tailwind` `Prisma` `SQLite` |
-| 🛡️ **TitikAman** | Platform navigasi keamanan berbasis komunitas dengan *SafePass routing*, peta interaktif Leaflet, verifikasi foto AI, dan fitur SOS (*Hackathon Logicodix*). | `Laravel` `Bootstrap 5` `Leaflet` `AI API` |
-| 🏢 **e-SSPD PUSTIKOM UNJ** | Sistem manajemen surat tugas internal dengan sinkronisasi data pegawai via REST API, presensi GPS/kamera, dan login Microsoft SSO. | `Laravel` `MySQL` `REST API` `SSO` |
-| 🎬 **Light Star EO** | Website profil kru *broadcast* dan *event organizer* lengkap dengan autentikasi Google OAuth, form pemesanan, dan analitik pengunjung. | `Laravel` `MySQL` `Google OAuth` |
-| 🤖 **Nova Discord Bot** | Bot komunitas Discord dengan balasan percakapan spontan berbasis Google Gemini API dan memori jangka panjang per pengguna. | `Node.js` `Discord.js` `Gemini API` |
+| 📸 **Happy Click** | Neo-Brutalism web photobooth application featuring Kiosk & Operator modes, live camera capture, local printing, and QR code photo sharing. | `Next.js 16` `Tailwind` `Prisma` `SQLite` |
+| 🛡️ **TitikAman** | Community-sourced safety navigation platform with SafePass routing, interactive Leaflet maps, AI photo verification, and SOS alerts (*Hackathon Logicodix*). | `Laravel` `Bootstrap 5` `Leaflet` `AI API` |
+| 🏢 **e-SSPD PUSTIKOM UNJ** | Internal assignment letter management system with REST API data synchronization, GPS/camera attendance verification, and Microsoft SSO login. | `Laravel` `MySQL` `REST API` `SSO` |
+| 🎬 **Light Star EO** | Official web platform for a broadcast and event organizer crew featuring Google OAuth, booking inquiry forms, and visitor analytics. | `Laravel` `MySQL` `Google OAuth` |
+| 🤖 **Nova Discord Bot** | Community Discord bot powered by Google Gemini API featuring spontaneous conversational replies and persistent per-user JSON memory. | `Node.js` `Discord.js` `Gemini API` |
 
 ---
 
@@ -72,5 +73,5 @@ Halo! Saya **Rafa Valian Putra Annaffi**, mahasiswa Sistem Informasi di **Univer
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Foxry-hub&theme=tokyonight&background=0f172a&ring=38bdf8&fire=7c3aed&currStreakLabel=38bdf8&border=1e293b" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Foxry-hub&theme=tokyonight&background=0f172a&ring=38bdf8&fire=7c3aed&currStreakLabel=38bdf8&border_color=1e293b" alt="GitHub Streak" />
 </div>
