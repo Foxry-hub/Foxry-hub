@@ -48,7 +48,7 @@ Hi! I'm **Rafa Valian Putra Annaffi**, an undergraduate **Information Systems** 
 
 **Design & Creative**
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=figma,ai&theme=dark" />
 </p>
 
 ---
