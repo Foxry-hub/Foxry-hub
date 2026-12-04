@@ -68,8 +68,8 @@ Hi! I'm **Rafa Valian Putra Annaffi**, an undergraduate **Information Systems** 
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Foxry-hub&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&bg_color=0f172a&title_color=38bdf8&icon_color=7c3aed&border_color=1e293b"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Foxry-hub&layout=compact&langs_count=8&theme=tokyonight&bg_color=0f172a&title_color=38bdf8&border_color=1e293b"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=Foxry-hub&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&bg_color=0f172a&title_color=38bdf8&icon_color=7c3aed&border_color=1e293b"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Foxry-hub&layout=compact&langs_count=8&theme=tokyonight&bg_color=0f172a&title_color=38bdf8&border_color=1e293b"/>
 </div>
 
 <div align="center">
