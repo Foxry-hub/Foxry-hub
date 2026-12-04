@@ -12,13 +12,10 @@
 
 <!-- Social & Portfolio Badges -->
 <p align="center">
-  <a href="https://lightstarmedia.my.id" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Nexus%20%2F%20Valian-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="mailto:emailkamu@gmail.com">
+  <a href="mailto:rvalian11@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://instagram.com/username_art_kamu" target="_blank">
+  <a href="https://instagram.com/vlliannn" target="_blank">
     <img src="https://img.shields.io/badge/Art%20Showcase-Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
